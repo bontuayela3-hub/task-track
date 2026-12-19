@@ -1,0 +1,10 @@
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Node.js dependencies
+node_modules/
